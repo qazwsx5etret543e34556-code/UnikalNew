@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022"],
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+    "paths": {
+      "@/*": ["./apps/desktop/src/renderer/src/*"],
+      "@video-uniqueizer/shared-types": ["./packages/shared-types/src/index.ts"],
+      "@video-uniqueizer/ffmpeg-command-builder": ["./packages/ffmpeg-command-builder/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "**/dist/**", "**/build/**"]
+}
