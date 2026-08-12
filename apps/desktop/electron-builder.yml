@@ -1,0 +1,66 @@
+appId: com.videouniqueizer.pro
+productName: Video Uniqueizer Pro
+copyright: Copyright © 2024 Video Uniqueizer Pro Team
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - dist-electron/**/*
+  - dist/renderer/**/*
+  - resources/**/*
+  - package.json
+
+extraResources:
+  - from: resources/ffmpeg
+    to: ffmpeg
+  - from: resources/icons
+    to: icons
+  - from: resources/default-presets
+    to: default-presets
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icons/icon.ico
+  artifactName: ${productName}-${version}-Setup.${ext}
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Video Uniqueizer Pro
+  uninstallDisplayName: Video Uniqueizer Pro
+  allowElevation: true
+  perMachine: true
+  installerIcon: resources/icons/icon.ico
+  uninstallerIcon: resources/icons/icon.ico
+  installerHeaderIcon: resources/icons/icon.ico
+
+fileAssociations:
+  - ext: mp4
+    name: MP4 Video
+    role: Viewer
+  - ext: mkv
+    name: MKV Video
+    role: Viewer
+  - ext: avi
+    name: AVI Video
+    role: Viewer
+  - ext: mov
+    name: MOV Video
+    role: Viewer
+  - ext: webm
+    name: WebM Video
+    role: Viewer
+
+publish:
+  provider: generic
+  url: https://updates.videouniqueizer.com
+
+afterPack: scripts/after-pack.js
+afterSign: scripts/notarize.js
