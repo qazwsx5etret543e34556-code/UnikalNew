@@ -1,104 +1,83 @@
 ```
 # Dependencies
 node_modules/
-.pnpm-store/
 
 # Build outputs
 dist/
 build/
 target/
 
+# Electron-specific
+**/node_modules/
+**/dist/
+**/build/
+
 # TypeScript/JavaScript
 *.tsbuildinfo
-.next/
-.nuxt/
-.vuepress/dist
-.output
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-.ENV
-.python-version
+*.js.map
+*.jsx.map
+*.ts.map
 
 # Logs
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 
 # Environment variables
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# IDE
+# IDE specific
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Archives
-*.zip
-*.tar.gz
-*.rar
-*.7z
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# Python (if any Python files exist in the project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
-# Coverage
-coverage/
-*.coverage
-.htmlcov/
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
 
 # Testing
-.mypy_cache/
+coverage/
+htmlcov/
+*.coverage
 .pytest_cache/
-.jest/
+.mypy_cache/
 
-# Electron/NodeGUI
-release/
-.packages/
-
-# Rust/Cargo (if applicable)
-Cargo.lock
-*.lock
-
-# Go (if applicable)
-*.exe
-*.dll
-*.so
-*.dylib
-
-# Desktop app specific
-apps/desktop/resources/ffmpeg/
-*.app
-*.dmg
-*.pkg
-*.msi
-*.deb
+# Compression artifacts
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
 *.rpm
-
-# Turborepo
-.node-version
-.vercel
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```

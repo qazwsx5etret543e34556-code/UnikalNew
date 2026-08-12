@@ -1,0 +1,196 @@
+{
+  "ru": {
+    "translation": {
+      "app": {
+        "title": "Video Uniqueizer Pro",
+        "version": "Версия 1.0.0"
+      },
+      "menu": {
+        "file": "Файл",
+        "edit": "Правка",
+        "view": "Вид",
+        "help": "Помощь",
+        "queue": "Очередь",
+        "presets": "Пресеты",
+        "settings": "Настройки",
+        "license": "Лицензия",
+        "logs": "Логи",
+        "exit": "Выход"
+      },
+      "queue": {
+        "title": "Очередь заданий",
+        "addFiles": "Добавить файлы",
+        "addAllToQueue": "Добавить все в очередь",
+        "start": "Старт",
+        "pause": "Пауза",
+        "stop": "Стоп",
+        "clearCompleted": "Очистить завершённые",
+        "noItems": "Очередь пуста",
+        "itemsCount": "Элементов: {{count}}",
+        "status": {
+          "pending": "Ожидание",
+          "processing": "Обработка",
+          "completed": "Завершено",
+          "failed": "Ошибка",
+          "cancelled": "Отменено"
+        },
+        "progress": "Прогресс",
+        "eta": "Осталось времени",
+        "speed": "Скорость",
+        "outputPath": "Выходной путь",
+        "error": "Ошибка"
+      },
+      "presets": {
+        "title": "Пресеты",
+        "newPreset": "Новый пресет",
+        "editPreset": "Редактировать пресет",
+        "deletePreset": "Удалить пресет",
+        "exportPreset": "Экспорт пресета",
+        "importPreset": "Импорт пресета",
+        "resetDefaults": "Сбросить к стандартным",
+        "name": "Название",
+        "description": "Описание",
+        "encoderMode": "Кодировщик",
+        "effects": "Эффекты",
+        "save": "Сохранить",
+        "cancel": "Отмена",
+        "confirmDelete": "Вы уверены, что хотите удалить этот пресет?",
+        "defaultPresets": {
+          "basic": "Базовая уникализация",
+          "advanced": "Расширенная уникализация",
+          "gpuFast": "Быстрое GPU (NVIDIA)"
+        }
+      },
+      "effects": {
+        "title": "Эффекты",
+        "video": "Видео эффекты",
+        "audio": "Аудио эффекты",
+        "overlay": "Наложения",
+        "brightness": "Яркость",
+        "contrast": "Контраст",
+        "saturation": "Насыщенность",
+        "hue": "Оттенок",
+        "sharpness": "Резкость",
+        "colorBalance": "Цветовой баланс",
+        "speed": "Скорость",
+        "resolution": "Разрешение",
+        "zoom": "Масштаб",
+        "rotate": "Поворот",
+        "flipHorizontal": "Отразить горизонтально",
+        "flipVertical": "Отразить вертикально",
+        "noise": "Шум",
+        "blur": "Размытие",
+        "sticker": "Стикер",
+        "backgroundAudio": "Фоновое аудио",
+        "startImage": "Начальное изображение",
+        "baitVideo": "Bait видео",
+        "transparentSquare": "Прозрачный квадрат",
+        "backgroundReplace": "Замена фона",
+        "multiplier": "Мультипликатор",
+        "metadataClean": "Очистка метаданных",
+        "audioPitchShift": "Сдвиг тональности",
+        "audioVolume": "Громкость аудио",
+        "enabled": "Включено",
+        "min": "Мин",
+        "max": "Макс",
+        "selectFile": "Выбрать файл"
+      },
+      "settings": {
+        "title": "Настройки",
+        "general": "Общие",
+        "encoding": "Кодирование",
+        "language": "Язык",
+        "theme": "Тема",
+        "outputFolder": "Папка вывода",
+        "selectFolder": "Выбрать папку",
+        "maxConcurrentJobs": "Макс. одновременных задач",
+        "deleteOriginal": "Удалить оригинал после обработки",
+        "safeMode": "Безопасный режим",
+        "encoderMode": "Режим кодировщика",
+        "encoderModes": {
+          "cpu": "CPU (libx264)",
+          "gpu_nv": "GPU NVIDIA (NVENC)",
+          "gpu_amd": "GPU AMD (AMF)"
+        },
+        "notifications": "Уведомления",
+        "checkUpdates": "Проверять обновления",
+        "logLevel": "Уровень логирования",
+        "save": "Сохранить",
+        "reset": "Сбросить"
+      },
+      "license": {
+        "title": "Лицензия",
+        "status": "Статус",
+        "activated": "Активировано",
+        "notActivated": "Не активировано",
+        "expired": "Истекло",
+        "activate": "Активировать",
+        "deactivate": "Деактивировать",
+        "enterToken": "Введите лицензионный токен",
+        "tokenPlaceholder": "XXXX-XXXX-XXXX-XXXX",
+        "hwid": "ID устройства",
+        "expiresAt": "Действует до",
+        "features": "Функции",
+        "offlineActivation": "Оффлайн активация",
+        "generateRequest": "Сгенерировать запрос",
+        "enterResponse": "Введите ответный код",
+        "apply": "Применить",
+        "activatedStub": "Активировано (STUB режим)",
+        "message": {
+          "success": "Успешно активировано",
+          "error": "Ошибка активации",
+          "invalidToken": "Неверный токен",
+          "expired": "Лицензия истекла",
+          "hwidMismatch": "Лицензия не соответствует этому устройству"
+        }
+      },
+      "logs": {
+        "title": "Логи",
+        "clear": "Очистить",
+        "export": "Экспорт",
+        "level": {
+          "info": "Инфо",
+          "warn": "Предупреждение",
+          "error": "Ошибка",
+          "debug": "Отладка"
+        },
+        "timestamp": "Время",
+        "message": "Сообщение"
+      },
+      "common": {
+        "ok": "OK",
+        "cancel": "Отмена",
+        "yes": "Да",
+        "no": "Нет",
+        "save": "Сохранить",
+        "delete": "Удалить",
+        "edit": "Редактировать",
+        "add": "Добавить",
+        "remove": "Удалить",
+        "loading": "Загрузка...",
+        "error": "Ошибка",
+        "success": "Успешно",
+        "confirm": "Подтвердить",
+        "close": "Закрыть"
+      },
+      "errors": {
+        "fileNotFound": "Файл не найден",
+        "invalidFormat": "Неверный формат файла",
+        "noSpace": "Недостаточно места на диске",
+        "ffmpegNotFound": "FFmpeg не найден",
+        "encodeFailed": "Ошибка кодирования",
+        "unknown": "Неизвестная ошибка"
+      },
+      "toasts": {
+        "fileAdded": "Файл добавлен в очередь",
+        "filesAdded": "Файлов добавлено: {{count}}",
+        "encodingStarted": "Кодирование началось",
+        "encodingCompleted": "Кодирование завершено",
+        "encodingFailed": "Ошибка кодирования",
+        "presetSaved": "Пресет сохранён",
+        "presetDeleted": "Пресет удалён",
+        "settingsSaved": "Настройки сохранены"
+      }
+    }
+  }
+}
