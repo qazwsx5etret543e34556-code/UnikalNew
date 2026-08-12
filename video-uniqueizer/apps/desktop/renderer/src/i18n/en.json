@@ -1,0 +1,196 @@
+{
+  "en": {
+    "translation": {
+      "app": {
+        "title": "Video Uniqueizer Pro",
+        "version": "Version 1.0.0"
+      },
+      "menu": {
+        "file": "File",
+        "edit": "Edit",
+        "view": "View",
+        "help": "Help",
+        "queue": "Queue",
+        "presets": "Presets",
+        "settings": "Settings",
+        "license": "License",
+        "logs": "Logs",
+        "exit": "Exit"
+      },
+      "queue": {
+        "title": "Task Queue",
+        "addFiles": "Add Files",
+        "addAllToQueue": "Add All to Queue",
+        "start": "Start",
+        "pause": "Pause",
+        "stop": "Stop",
+        "clearCompleted": "Clear Completed",
+        "noItems": "Queue is empty",
+        "itemsCount": "Items: {{count}}",
+        "status": {
+          "pending": "Pending",
+          "processing": "Processing",
+          "completed": "Completed",
+          "failed": "Failed",
+          "cancelled": "Cancelled"
+        },
+        "progress": "Progress",
+        "eta": "Time Remaining",
+        "speed": "Speed",
+        "outputPath": "Output Path",
+        "error": "Error"
+      },
+      "presets": {
+        "title": "Presets",
+        "newPreset": "New Preset",
+        "editPreset": "Edit Preset",
+        "deletePreset": "Delete Preset",
+        "exportPreset": "Export Preset",
+        "importPreset": "Import Preset",
+        "resetDefaults": "Reset to Defaults",
+        "name": "Name",
+        "description": "Description",
+        "encoderMode": "Encoder",
+        "effects": "Effects",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirmDelete": "Are you sure you want to delete this preset?",
+        "defaultPresets": {
+          "basic": "Basic Unique",
+          "advanced": "Advanced Unique",
+          "gpuFast": "Fast GPU (NVIDIA)"
+        }
+      },
+      "effects": {
+        "title": "Effects",
+        "video": "Video Effects",
+        "audio": "Audio Effects",
+        "overlay": "Overlays",
+        "brightness": "Brightness",
+        "contrast": "Contrast",
+        "saturation": "Saturation",
+        "hue": "Hue",
+        "sharpness": "Sharpness",
+        "colorBalance": "Color Balance",
+        "speed": "Speed",
+        "resolution": "Resolution",
+        "zoom": "Zoom",
+        "rotate": "Rotate",
+        "flipHorizontal": "Flip Horizontal",
+        "flipVertical": "Flip Vertical",
+        "noise": "Noise",
+        "blur": "Blur",
+        "sticker": "Sticker",
+        "backgroundAudio": "Background Audio",
+        "startImage": "Start Image",
+        "baitVideo": "Bait Video",
+        "transparentSquare": "Transparent Square",
+        "backgroundReplace": "Background Replace",
+        "multiplier": "Multiplier",
+        "metadataClean": "Metadata Clean",
+        "audioPitchShift": "Audio Pitch Shift",
+        "audioVolume": "Audio Volume",
+        "enabled": "Enabled",
+        "min": "Min",
+        "max": "Max",
+        "selectFile": "Select File"
+      },
+      "settings": {
+        "title": "Settings",
+        "general": "General",
+        "encoding": "Encoding",
+        "language": "Language",
+        "theme": "Theme",
+        "outputFolder": "Output Folder",
+        "selectFolder": "Select Folder",
+        "maxConcurrentJobs": "Max Concurrent Jobs",
+        "deleteOriginal": "Delete Original After Processing",
+        "safeMode": "Safe Mode",
+        "encoderMode": "Encoder Mode",
+        "encoderModes": {
+          "cpu": "CPU (libx264)",
+          "gpu_nv": "GPU NVIDIA (NVENC)",
+          "gpu_amd": "GPU AMD (AMF)"
+        },
+        "notifications": "Notifications",
+        "checkUpdates": "Check for Updates",
+        "logLevel": "Log Level",
+        "save": "Save",
+        "reset": "Reset"
+      },
+      "license": {
+        "title": "License",
+        "status": "Status",
+        "activated": "Activated",
+        "notActivated": "Not Activated",
+        "expired": "Expired",
+        "activate": "Activate",
+        "deactivate": "Deactivate",
+        "enterToken": "Enter License Token",
+        "tokenPlaceholder": "XXXX-XXXX-XXXX-XXXX",
+        "hwid": "Device ID",
+        "expiresAt": "Valid Until",
+        "features": "Features",
+        "offlineActivation": "Offline Activation",
+        "generateRequest": "Generate Request",
+        "enterResponse": "Enter Response Code",
+        "apply": "Apply",
+        "activatedStub": "Activated (STUB Mode)",
+        "message": {
+          "success": "Successfully activated",
+          "error": "Activation error",
+          "invalidToken": "Invalid token",
+          "expired": "License expired",
+          "hwidMismatch": "License does not match this device"
+        }
+      },
+      "logs": {
+        "title": "Logs",
+        "clear": "Clear",
+        "export": "Export",
+        "level": {
+          "info": "Info",
+          "warn": "Warning",
+          "error": "Error",
+          "debug": "Debug"
+        },
+        "timestamp": "Timestamp",
+        "message": "Message"
+      },
+      "common": {
+        "ok": "OK",
+        "cancel": "Cancel",
+        "yes": "Yes",
+        "no": "No",
+        "save": "Save",
+        "delete": "Delete",
+        "edit": "Edit",
+        "add": "Add",
+        "remove": "Remove",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "close": "Close"
+      },
+      "errors": {
+        "fileNotFound": "File not found",
+        "invalidFormat": "Invalid file format",
+        "noSpace": "Not enough disk space",
+        "ffmpegNotFound": "FFmpeg not found",
+        "encodeFailed": "Encoding failed",
+        "unknown": "Unknown error"
+      },
+      "toasts": {
+        "fileAdded": "File added to queue",
+        "filesAdded": "Files added: {{count}}",
+        "encodingStarted": "Encoding started",
+        "encodingCompleted": "Encoding completed",
+        "encodingFailed": "Encoding failed",
+        "presetSaved": "Preset saved",
+        "presetDeleted": "Preset deleted",
+        "settingsSaved": "Settings saved"
+      }
+    }
+  }
+}
