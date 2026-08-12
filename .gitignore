@@ -1,0 +1,59 @@
+```
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+
+# Build outputs
+dist/
+build/
+target/
+out/
+.release/
+
+# TypeScript
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# Processed files
+*.d.ts
+*.d.ts.map
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+.jest/
+
+# Runtime data
+.happypack/
+.next/
+.nuxt/
+
+# Package manager
+pnpm-lock.yaml
+```

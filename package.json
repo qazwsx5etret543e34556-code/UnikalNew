@@ -1,0 +1,26 @@
+{
+  "name": "video-uniqueizer-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional video uniqueization desktop application",
+  "author": "Video Uniqueizer Pro Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "build:win": "turbo run build:win",
+    "preview": "turbo run preview",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean && rm -rf node_modules .turbo"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
